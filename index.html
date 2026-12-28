@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -20,10 +19,10 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=3067342126953172&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-    
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tanishaa Madam | विशेष समुदाय</title>
+<title>Sia Community Class | विशेष समुदाय</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -49,41 +48,40 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    padding:25px 15px;
+    padding:16px;
     overflow-x:hidden;
     position:relative;
 }
 
-/* Background */
 body:before{
     content:"";
     position:fixed;
-    width:400px;
-    height:400px;
+    width:350px;
+    height:350px;
     background:#7928ca;
-    filter:blur(160px);
-    opacity:.25;
-    top:-180px;
-    left:-150px;
+    filter:blur(150px);
+    opacity:.22;
+    top:-150px;
+    left:-120px;
     pointer-events:none;
 }
 
 body:after{
     content:"";
     position:fixed;
-    width:350px;
-    height:350px;
+    width:300px;
+    height:300px;
     background:#e879f9;
-    filter:blur(160px);
-    opacity:.15;
-    bottom:-150px;
-    right:-100px;
+    filter:blur(150px);
+    opacity:.14;
+    bottom:-130px;
+    right:-90px;
     pointer-events:none;
 }
 
 .wrapper{
     width:100%;
-    max-width:440px;
+    max-width:400px;
     position:relative;
     z-index:2;
 }
@@ -93,14 +91,14 @@ body:after{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    margin-bottom:18px;
+    margin-bottom:12px;
 }
 
 .brand{
     font-family:'Poppins',sans-serif;
-    font-size:14px;
+    font-size:13px;
     font-weight:800;
-    letter-spacing:1.5px;
+    letter-spacing:1px;
     color:white;
 }
 
@@ -109,7 +107,7 @@ body:after{
     color:#d8b4fe;
     background:rgba(168,85,247,.12);
     border:1px solid rgba(168,85,247,.35);
-    padding:7px 12px;
+    padding:5px 10px;
     border-radius:30px;
 }
 
@@ -117,76 +115,31 @@ body:after{
 .card{
     position:relative;
     overflow:hidden;
-    padding:30px 23px 24px;
+    padding:22px 18px 18px;
     text-align:center;
-    border-radius:27px;
+    border-radius:22px;
     background:linear-gradient(155deg,
     rgba(31,23,49,.97),
     rgba(13,11,25,.98));
     border:1px solid rgba(192,132,252,.25);
     box-shadow:
-    0 25px 80px rgba(0,0,0,.55),
-    0 0 45px rgba(168,85,247,.08);
+    0 20px 60px rgba(0,0,0,.55),
+    0 0 35px rgba(168,85,247,.08);
 }
 
 .card:before{
     content:"";
     position:absolute;
-    width:230px;
-    height:230px;
+    width:200px;
+    height:200px;
     border-radius:50%;
     background:#9333ea;
-    filter:blur(100px);
+    filter:blur(90px);
     opacity:.15;
-    top:-130px;
+    top:-110px;
     left:50%;
     transform:translateX(-50%);
     pointer-events:none;
-}
-
-/* Profile */
-.profile{
-    width:112px;
-    height:112px;
-    margin:0 auto 17px;
-    padding:4px;
-    border-radius:50%;
-    background:linear-gradient(135deg,#f0abfc,#9333ea,#6d28d9);
-    box-shadow:0 0 30px rgba(168,85,247,.4);
-    position:relative;
-}
-
-.profile img{
-    width:100%;
-    height:100%;
-    border-radius:50%;
-    object-fit:cover;
-    display:block;
-    background:#241536;
-}
-
-.profile-fallback{
-    width:100%;
-    height:100%;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    border-radius:50%;
-    background:#25133d;
-    color:#e9d5ff;
-    font-size:32px;
-    font-weight:800;
-}
-
-.online{
-    position:absolute;
-    width:17px;
-    height:17px;
-    border:3px solid #171126;
-    background:#4ade80;
-    border-radius:50%;
-    right:5px;
-    bottom:5px;
 }
 
 /* Name */
@@ -195,16 +148,16 @@ body:after{
     color:#e9d5ff;
     background:rgba(168,85,247,.12);
     border:1px solid rgba(192,132,252,.25);
-    padding:6px 13px;
+    padding:5px 12px;
     border-radius:30px;
     font-size:10px;
-    margin-bottom:12px;
+    margin-bottom:10px;
     letter-spacing:.5px;
 }
 
 h1{
-    font-size:32px;
-    line-height:1.4;
+    font-size:26px;
+    line-height:1.3;
     font-weight:800;
     background:linear-gradient(90deg,#fff,#e9b8ff,#c084fc);
     -webkit-background-clip:text;
@@ -213,47 +166,46 @@ h1{
 
 .subtitle{
     color:var(--muted);
-    font-size:13px;
-    line-height:2;
-    margin:10px 0 23px;
+    font-size:12px;
+    line-height:1.7;
+    margin:8px 0 15px;
 }
 
-/* Divider */
 .line{
-    width:55px;
+    width:45px;
     height:3px;
     background:linear-gradient(90deg,#a855f7,#e879f9);
     border-radius:10px;
-    margin:0 auto 22px;
+    margin:0 auto 15px;
 }
 
 /* Features */
 .features{
     display:grid;
-    gap:11px;
+    gap:8px;
     text-align:left;
-    margin-bottom:24px;
+    margin-bottom:16px;
 }
 
 .feature{
     display:flex;
     align-items:center;
-    gap:13px;
-    padding:12px;
-    border-radius:14px;
+    gap:10px;
+    padding:9px 11px;
+    border-radius:12px;
     background:rgba(255,255,255,.035);
     border:1px solid rgba(255,255,255,.065);
 }
 
 .feature-icon{
-    width:39px;
-    height:39px;
+    width:32px;
+    height:32px;
     flex-shrink:0;
     display:flex;
     justify-content:center;
     align-items:center;
-    border-radius:12px;
-    font-size:19px;
+    border-radius:10px;
+    font-size:16px;
     background:rgba(168,85,247,.15);
 }
 
@@ -261,27 +213,26 @@ h1{
     display:block;
     font-size:12px;
     color:#f3e8ff;
-    margin-bottom:3px;
 }
 
 .feature-text span{
     display:block;
     font-size:10px;
     color:#a9a0b7;
-    line-height:1.7;
+    line-height:1.4;
 }
 
 /* Timer */
 .timer{
     border:1px solid rgba(192,132,252,.2);
     background:rgba(168,85,247,.07);
-    padding:13px;
-    border-radius:14px;
-    margin-bottom:16px;
+    padding:10px;
+    border-radius:12px;
+    margin-bottom:12px;
 }
 
 .timer-text{
-    font-size:12px;
+    font-size:11px;
     color:#e9d5ff;
 }
 
@@ -295,7 +246,7 @@ h1{
     background:#30243f;
     border-radius:10px;
     overflow:hidden;
-    margin-top:11px;
+    margin-top:8px;
 }
 
 .progress-bar{
@@ -316,26 +267,26 @@ h1{
     display:flex;
     justify-content:center;
     align-items:center;
-    gap:10px;
+    gap:8px;
     width:100%;
-    padding:17px 12px;
-    border-radius:14px;
+    padding:14px 12px;
+    border-radius:12px;
     background:linear-gradient(100deg,#9333ea,#c026d3);
     color:white;
-    font-size:15px;
+    font-size:14px;
     font-weight:800;
     text-decoration:none;
-    box-shadow:0 8px 28px rgba(168,85,247,.27);
+    box-shadow:0 8px 24px rgba(168,85,247,.27);
     transition:.3s;
 }
 
 .join-btn:hover{
-    transform:translateY(-3px);
-    box-shadow:0 12px 35px rgba(168,85,247,.4);
+    transform:translateY(-2px);
+    box-shadow:0 12px 30px rgba(168,85,247,.4);
 }
 
 .join-btn span{
-    font-size:20px;
+    font-size:18px;
 }
 
 .stop-btn{
@@ -343,8 +294,8 @@ h1{
     background:none;
     color:#9d93aa;
     font-family:inherit;
-    font-size:11px;
-    margin-top:13px;
+    font-size:10px;
+    margin-top:8px;
     text-decoration:underline;
     cursor:pointer;
 }
@@ -352,10 +303,10 @@ h1{
 /* Footer */
 .footer{
     text-align:center;
-    margin-top:19px;
+    margin-top:12px;
     color:#777083;
     font-size:10px;
-    line-height:1.9;
+    line-height:1.6;
 }
 
 .footer strong{
@@ -363,9 +314,8 @@ h1{
 }
 
 @media(max-width:380px){
-    .card{padding:25px 17px 21px}
-    h1{font-size:28px}
-    .profile{width:100px;height:100px}
+    .card{padding:18px 14px 15px}
+    h1{font-size:23px}
 }
 </style>
 </head>
@@ -375,22 +325,15 @@ h1{
 <div class="wrapper">
 
     <div class="header">
-        <div class="brand">TANISHAA MADAM</div>
+        <div class="brand">SIA COMMUNITY CLASS</div>
         <div class="status">✦ विशेष समुदाय</div>
     </div>
 
     <main class="card">
 
-        <div class="profile">
-            <img src="./images%20(28).jpeg"
-                 alt="Tanishaa Madam"
-                 onerror="this.outerHTML='<div class=&quot;profile-fallback&quot;>TM</div>';">
-            <div class="online"></div>
-        </div>
-
         <div class="tag">✦ आपका स्वागत है ✦</div>
 
-        <h1>Tanishaa Madam</h1>
+        <h1>Sia Community Class</h1>
 
         <p class="subtitle">
             सीखने, उपयोगी जानकारियों और नई अपडेट्स के लिए
@@ -443,7 +386,7 @@ h1{
         </div>
 
         <a class="join-btn"
-           href="https://t.me/+WAvEBR1jRFUwOTNl">
+           href="https://t.me/+vU8PCKi50n85YTM1">
             <span>✈</span>
             टेलीग्राम समुदाय से जुड़ें
             <span>→</span>
@@ -453,7 +396,7 @@ h1{
 
     <div class="footer">
         सीखने और सामान्य जानकारी के उद्देश्य से।<br>
-        © 2026 <strong>Tanishaa Madam</strong> | सर्वाधिकार सुरक्षित
+        © 2026 <strong>Sia Community Class</strong> | सर्वाधिकार सुरक्षित
     </div>
 
 </div>
@@ -461,7 +404,7 @@ h1{
 <script>
 (function(){
 
-    const url = "https://t.me/+WAvEBR1jRFUwOTNl";
+    const url = "https://t.me/+vU8PCKi50n85YTM1";
 
     let seconds = 6;
     let stopped = false;
